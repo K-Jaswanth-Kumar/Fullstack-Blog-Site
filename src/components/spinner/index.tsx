@@ -7,9 +7,10 @@ export default function Spinner() {
     <ProgressBar
       height={"120"}
       width={"120"}
+      ariaLabel="Common Loader"
       borderColor="#000"
       barColor="#fff"
-      ariaLabel="Common Loader"
+      wrapperStyle={{ display: "block", margin: "auto" }}
     />
   );
 }

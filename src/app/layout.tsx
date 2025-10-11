@@ -1,9 +1,9 @@
 import "./globals.css";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import GlobalState from "@/context";
-import NextThemeProvider from "@/providers/theme-provider";
 import NextAuthProvider from "@/providers/next-auth-provider";
+import NextThemeProvider from "@/providers/theme-provider";
+import GlobalState from "@/context";
 import Header from "@/components/header";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -24,7 +24,7 @@ export default function RootLayout({
         <NextThemeProvider>
           <NextAuthProvider>
             <GlobalState>
-              <Header />
+              <Header/>
               {children}
             </GlobalState>
           </NextAuthProvider>

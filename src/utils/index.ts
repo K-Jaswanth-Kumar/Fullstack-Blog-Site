@@ -80,12 +80,12 @@ export const firebaseConfig = {
   storageBucket: "blog-app-97d34.appspot.com",
   messagingSenderId: "980489662763",
   appId: "1:980489662763:web:56af6495955d00bed7d56e",
-  measurementId: "G-D8QK3X4RR6",
+  measurementId: "G-D8QK3X4RR6"
 };
 
 export const initialBlogFormData = {
-  title: "",
-  description: "",
-  image: "",
-  category: "",
-};
+ title :  '',
+ description : '',
+ image : '',
+ category : '' 
+}
